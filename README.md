@@ -1,2 +1,2 @@
 # artchopp
-Site para restaurante
+Site criado para aprimoramento de seus negócios.
